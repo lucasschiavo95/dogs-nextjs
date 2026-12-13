@@ -1,0 +1,13 @@
+{
+  "allow": {
+    "next": [
+      "14.1.0"
+    ],
+    "typescript": [
+      "5.3.3"
+    ],
+    "is-async-function": [
+      "2.0.0"
+    ]
+  }
+}
